@@ -102,7 +102,7 @@ DOI: https://doi.org/10.5281/zenodo.22075470 - record: https://zenodo.org/record
 
 ### Trusting the Filename: File-Write Attacks from Untrusted Archive and Download Metadata
 File-write attacks driven by attacker-controlled archive and download metadata, across three 2026 CVEs. Zenodo, 2026. Author: Nallamothu, Pavan.
-DOI: https://doi.org/10.5281/zenodo.22075439 - record: https://zenodo.org/records/22075439 - landing page: https://pavanchow.github.io/papers/trusting-the-filename.html - second DOI: https://doi.org/10.20944/preprints202608.2314.v1 (Preprints.org, Crossref-registered, MDPI AG)
+DOI: https://doi.org/10.5281/zenodo.22075439 - record: https://zenodo.org/records/22075439 - landing page: https://pavanchow.github.io/papers/trusting-the-filename.html - second DOI: https://doi.org/10.20944/preprints202608.2314.v2 (Preprints.org, Crossref-registered, MDPI AG)
 
 ## Defined terms
 - EPI-SSRF (Egress-Path-Incomplete SSRF): server-side request forgery where an egress guard validates only part of the request surface, leaving an alternate egress path (e.g. a non-HTTP protocol such as SMTP) unchecked. Formalized in "SSRF Beyond HTTP", instantiated on CVE-2026-33234.

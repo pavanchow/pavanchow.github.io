@@ -12,7 +12,7 @@ Website: https://pavanchow.github.io/
 ## Published research
 
 - **SSRF Beyond HTTP** - DOI [10.5281/zenodo.22075470](https://doi.org/10.5281/zenodo.22075470)
-- **Trusting the Filename: File-Write Attacks from Untrusted Archive and Download Metadata** - DOI [10.5281/zenodo.22075439](https://doi.org/10.5281/zenodo.22075439), also [10.20944/preprints202608.2314.v1](https://doi.org/10.20944/preprints202608.2314.v1) (Preprints.org, Crossref-registered)
+- **Trusting the Filename: File-Write Attacks from Untrusted Archive and Download Metadata** - DOI [10.5281/zenodo.22075439](https://doi.org/10.5281/zenodo.22075439), also [10.20944/preprints202608.2314.v2](https://doi.org/10.20944/preprints202608.2314.v2) (Preprints.org, Crossref-registered)
 
 ## Selected CVEs and advisories
 
