@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pavanchow.github.io/sitemap.xml
+Sitemap: https://pavanchow.gitlab.io/github-sitemap.xml
 
 # LLM/AI agents: structured manifest at https://pavanchow.github.io/llms.txt (full bodies: /llms-full.txt)
