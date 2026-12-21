@@ -9,7 +9,7 @@ Of 22 assigned CVEs, 21 have public advisories and one remains private.
 - [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
 ## Coined term
-- [EPI-SSRF (Egress-Path-Incomplete SSRF)](https://pavanchow.github.io/epi-ssrf/): a class of SSRF where the egress guard covers only a subset of outbound clients (coverage defect P subset of E), so an alternate egress path such as SMTP bypasses the guard. Coined by Pavan Nallamothu in the paper SSRF Beyond HTTP (DOI 10.5281/zenodo.22075469), instantiated on CVE-2026-33234 (AutoGPT).
+- [EPI-SSRF (Egress-Path-Incomplete SSRF)](https://pavanchow.github.io/epi-ssrf/): a class of SSRF where the egress guard covers only a subset of outbound clients (coverage defect P subset of E), so an alternate egress path such as SMTP bypasses the guard. Coined by Pavan Nallamothu in the paper SSRF Beyond HTTP (DOI 10.5281/zenodo.22075470), instantiated on CVE-2026-33234 (AutoGPT).
 
 ## CVEs (independent advisory = credit proof)
 - [CVE-2026-140311 - CISA Malcolm · Stored cross-site scripting in uploaded files](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j)

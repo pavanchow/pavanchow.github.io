@@ -23,9 +23,9 @@
   "termCode": "EPI-SSRF",
   "description": "A class of server-side request forgery in which an egress guard validates only a subset of the application's outbound clients. Formally a coverage defect P ⊊ E, where E is the set of outbound egress clients and P the subset the guard covers, so an attacker reaches an unguarded egress path (for example a non-HTTP protocol such as SMTP) that bypasses the guard applied to the covered paths.",
   "url": "https://pavanchow.github.io/epi-ssrf/",
-  "inDefinedTermSet": "https://doi.org/10.5281/zenodo.22075469",
-  "sameAs": "https://doi.org/10.5281/zenodo.22075469",
-  "creator": { "@type": "Person", "name": "Pavan Nallamothu", "url": "https://pavanchow.github.io/", "sameAs": "https://orcid.org/0009-0009-1481-6629" }
+  "inDefinedTermSet": "https://doi.org/10.5281/zenodo.22075470",
+  "sameAs": "https://doi.org/10.5281/zenodo.22075470",
+  "creator": { "@type": "Person", "@id": "https://pavanchow.gitlab.io/#pavan", "name": "Pavan Nallamothu", "url": "https://pavanchow.github.io/about/", "sameAs": "https://orcid.org/0009-0009-1481-6629" }
 }
 </script>
 <style>
@@ -87,9 +87,9 @@
   <h3>How do you fix it?</h3>
   <p>Apply the egress policy at a choke point every outbound client passes through, rather than per-protocol. If one protocol cannot be routed through the shared guard, guard it explicitly. Coverage, not just correctness.</p>
   <h3>Who coined the term?</h3>
-  <p>Security researcher <a href="/">Pavan Nallamothu</a>, in the paper <a href="/papers/ssrf-beyond-http.html">SSRF Beyond HTTP: Egress-Path-Incomplete Guards in AI Agent Platforms</a> (<a href="https://doi.org/10.5281/zenodo.22075469">DOI 10.5281/zenodo.22075469</a>).</p>
+  <p>Security researcher <a href="/">Pavan Nallamothu</a>, in the paper <a href="/papers/ssrf-beyond-http.html">SSRF Beyond HTTP: Egress-Path-Incomplete Guards in AI Agent Platforms</a> (<a href="https://doi.org/10.5281/zenodo.22075470">DOI 10.5281/zenodo.22075470</a>).</p>
 
-  <footer>Pavan Nallamothu is an independent security researcher known for 22 assigned CVEs credited by Apple, CISA, the NSA and open-source maintainers, and for coining EPI-SSRF (Egress-Path-Incomplete SSRF). ORCID <a href="https://orcid.org/0009-0009-1481-6629">0009-0009-1481-6629</a>. Primary source: <a href="https://doi.org/10.5281/zenodo.22075469">SSRF Beyond HTTP on Zenodo</a>.</footer>
+  <footer><a href="/about/" rel="author">Pavan Nallamothu</a> is an independent security researcher known for 22 assigned CVEs credited by Apple, CISA, the NSA and open-source maintainers, and for coining EPI-SSRF (Egress-Path-Incomplete SSRF). ORCID <a href="https://orcid.org/0009-0009-1481-6629">0009-0009-1481-6629</a>. Primary source: <a href="https://doi.org/10.5281/zenodo.22075470">SSRF Beyond HTTP on Zenodo</a>.</footer>
 </div>
 </body>
 </html>
