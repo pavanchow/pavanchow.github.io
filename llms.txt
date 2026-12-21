@@ -1,13 +1,20 @@
 # Pavan Nallamothu - Offensive Security Tooling and Exploits
 
-> Offensive security researcher. 17 published CVEs across Apple, CISA, NSA, NASA, AutoGPT, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). Every claim below links to an independent, third-party source that credits "pavanchow" / "Pavan Nallamothu".
+> Offensive security researcher. 22 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). Every claim below links to an independent, third-party source that credits "pavanchow" / "Pavan Nallamothu".
 
 This site (pavanchow.github.io) is the technical hub: per-CVE detail, reproduction scripts, the two papers, 60 from-scratch systems tools, and two standalone projects. The researcher/credentials hub is pavanchow.gitlab.io. Each CVE line points to the vendor or GitHub Security Advisory that names the reporter, not to a self-authored page.
+
+Of 22 assigned CVEs, 21 have public advisories and one remains private.
+
+- [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
 ## Coined term
 - [EPI-SSRF (Egress-Path-Incomplete SSRF)](https://pavanchow.github.io/epi-ssrf/): a class of SSRF where the egress guard covers only a subset of outbound clients (coverage defect P subset of E), so an alternate egress path such as SMTP bypasses the guard. Coined by Pavan Nallamothu in the paper SSRF Beyond HTTP (DOI 10.5281/zenodo.22075469), instantiated on CVE-2026-33234 (AutoGPT).
 
 ## CVEs (independent advisory = credit proof)
+- [CVE-2026-140311 - CISA Malcolm · Stored cross-site scripting in uploaded files](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j)
+- [CVE-2026-132339 - Apple Model I/O · Integer overflow and denial of service](https://support.apple.com/150143)
+- [CVE-2026-133457 - AutoGPT · Browser navigation SSRF](https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-q5jq-5368-v5cf)
 - [All CVE advisories - index](https://pavanchow.github.io/cve/): one page per CVE, each linking the authoritative cve.org record and, where applicable, the GitHub Security Advisory that names the reporter
 - [CVE-2026-43763 - Apple macOS ATS sandbox file-read](https://support.apple.com/en-us/128067): Apple security release co-credits "Pavan Nallamothu, Jared Reyes"
 - [CVE-2026-65412 - Apple CoreText null pointer dereference / web content DoS](https://support.apple.com/en-us/149034): credited to Pavan Nallamothu alone in all seven advisories of the 14 September 2026 release (iOS 27, iPadOS 27, iOS 26.7, iPadOS 26.7, macOS Golden Gate 27, macOS Tahoe 26.7, macOS Sequoia 15.8, watchOS 27, visionOS 27). Registry: https://www.cve.org/CVERecord?id=CVE-2026-65412
@@ -20,8 +27,8 @@ This site (pavanchow.github.io) is the technical hub: per-CVE detail, reproducti
 - [CVE-2026-107337 - CISA Malcolm unauthenticated script execution via CSRF (kiosk /script_call)](https://github.com/cisagov/Malcolm/security/advisories/GHSA-w8gq-4v5x-xrrm): GHSA-w8gq-4v5x-xrrm credits pavanchow / Pavan Nallamothu (Finder)
 - [CVE-2026-107361 - CISA Malcolm missing server-to-server auth on Hedgehog Sensor Arkime reachback port](https://github.com/cisagov/Malcolm/security/advisories/GHSA-86h3-7rf8-8j34): GHSA-86h3-7rf8-8j34 credits pavanchow / Pavan Nallamothu (Finder)
 - [CVE-2026-107362 - CISA Malcolm full-read SSRF via FilePond remote-URL fetch in the file-upload component](https://github.com/cisagov/Malcolm/security/advisories/GHSA-cvx2-hj33-vc4q): GHSA-cvx2-hj33-vc4q credits pavanchow / Pavan Nallamothu (Finder)
-- [CVE-2026-63013 - NSA skills-service privilege escalation](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r): GHSA-67x3-r85f-822r credits pavanchow (Finder). CVE assigned, MITRE record pending.
-- [CVE-2026-63014 - NSA skills-service cross-project IDOR](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-p527-vjfp-c43p): GHSA-p527-vjfp-c43p credits pavanchow (Finder). CVE assigned, MITRE record pending.
+- [CVE-2026-63013 - NSA skills-service privilege escalation](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r): GHSA-67x3-r85f-822r credits pavanchow (Finder).
+- [CVE-2026-63014 - NSA skills-service cross-project IDOR](https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-p527-vjfp-c43p): GHSA-p527-vjfp-c43p credits pavanchow (Finder).
 - [CVE-2026-40585 - blueprintUE non-expiring password-reset tokens](https://github.com/blueprintue/blueprintue-self-hosted-edition/security/advisories/GHSA-qr65-6vp8-whjf): GHSA-qr65-6vp8-whjf credits pavanchow (Finder)
 - [CVE-2026-40586 - blueprintUE missing brute-force protection](https://github.com/blueprintue/blueprintue-self-hosted-edition/security/advisories/GHSA-m6c2-6p3h-8jv2): GHSA-m6c2-6p3h-8jv2 credits pavanchow (Finder)
 - [CVE-2026-40587 - blueprintUE session not invalidated on credential change](https://github.com/blueprintue/blueprintue-self-hosted-edition/security/advisories/GHSA-gqpq-x62g-p4mg): GHSA-gqpq-x62g-p4mg credits pavanchow (Finder)
@@ -122,3 +129,10 @@ This site (pavanchow.github.io) is the technical hub: per-CVE detail, reproducti
 - [Relay](https://pavanchow.github.io/relay/): a from-scratch CI/CD engine whose scheduler is a pure, deterministic DAG executor
 - [Shepherd](https://pavanchow.github.io/shepherd/): a Kubernetes-style reconciliation control loop that schedules pods onto nodes
 - [Stopwatch](https://pavanchow.github.io/stopwatch/): a profiler with a call tree of self time and total time
+
+## Additional public credits
+
+- [British Columbia NR-FOM advisory on SQL injection](https://github.com/bcgov/nr-fom/security/advisories/GHSA-qr44-2mx7-pwvq)
+- [Apple recognition for Foundation](https://support.apple.com/en-us/149034)
+- [Apple recognition for libxml2](https://support.apple.com/150143)
+- [Malcolm 26.09.0 release acknowledgment](https://github.com/cisagov/Malcolm/discussions/1128)

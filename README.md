@@ -3,7 +3,7 @@
 **Security Researcher** - Jersey City, NJ · MS Cybersecurity, Pace University
 
 Published vulnerability research credited by Apple, CISA, the NSA, NASA, and open-source
-maintainers. 17 assigned CVEs across Apple, CISA, the NSA, NASA, AutoGPT, yt-dlp, and
+maintainers. 22 assigned CVEs across Apple, CISA, the NSA, AutoGPT, PowSyBl, yt-dlp, and
 BlueprintUE, plus published GitHub Security Advisories and two research papers on
 SSRF and archive/download file-write attacks.
 
@@ -18,6 +18,10 @@ Website: https://pavanchow.github.io/
 
 | ID | Project | Class |
 |----|---------|-------|
+| [CVE-2026-140105](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) | PowSyBl Core | Denial of service |
+| [CVE-2026-140311](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j) | CISA Malcolm | Stored cross-site scripting in uploaded files |
+| [CVE-2026-132339](https://support.apple.com/150143) | Apple Model I/O | Integer overflow and denial of service |
+| [CVE-2026-133457](https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-q5jq-5368-v5cf) | AutoGPT | Browser navigation SSRF |
 | CVE-2026-43763 | Apple (App Transport Security) | Transport security |
 | CVE-2026-65412 | Apple (CoreText) | Denial of service |
 | CVE-2026-92148 | NationalSecurityAgency/skills-service | Privilege escalation |

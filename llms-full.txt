@@ -1,8 +1,24 @@
 # Pavan Nallamothu - Offensive Security Research (full)
 
-> Offensive security researcher. 17 published CVEs across Apple, CISA, NSA, NASA, AutoGPT, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
+> Offensive security researcher. 22 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
+
+Of 22 assigned CVEs, 21 have public advisories and one remains private.
+
+- [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
 ## CVEs
+
+### CVE-2026-140311 - CISA Malcolm · Stored cross-site scripting in uploaded files
+Malcolm served uploaded HTML from its own origin. Opening a shared file could run scripts with the permissions of the signed-in viewer. The published record covers Malcolm through 26.09.0. CISA rates the issue 8.7 High under CVSS v3.1 and 9.2 Critical under v4.0.
+https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j
+
+### CVE-2026-132339 - Apple Model I/O · Integer overflow and denial of service
+An integer overflow in Model I/O could let an app cause a denial of service. Apple improved input validation. Apple lists fixes in macOS Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4. The advisory credits Pavan Nallamothu for the report.
+https://support.apple.com/150143
+
+### CVE-2026-133457 - AutoGPT · Browser navigation SSRF
+AutoGPT checked the initial browser destination but could miss changes during redirects, later navigation or DNS resolution. Internal content could appear in the browser response. Versions from 0.6.50 up to 0.9.0 were affected. The project fixed the issue in 0.9.0 and credits Pavan Nallamothu as a finder.
+https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-q5jq-5368-v5cf
 
 ### CVE-2026-43763 - Apple macOS ATS sandbox file-read (medium)
 A permissions issue in Apple Type Services (ATS) allowed a sandboxed process file-read access outside its container. Fixed across macOS Tahoe, Sequoia, and Sonoma. Co-credited by Apple to Pavan Nallamothu and Jared Reyes.
@@ -49,11 +65,11 @@ The file-upload component passes a client-supplied remote URL to the unmodified 
 Independent source: https://github.com/cisagov/Malcolm/security/advisories/GHSA-cvx2-hj33-vc4q
 
 ### CVE-2026-63013 - NSA skills-service privilege escalation (high, CVSS 8.8)
-Three admin-group assignment endpoints grant admin roles with no caller-authorization check. Any authenticated user takes over any project, quiz, or global badge, reading and destructively deleting data. CVE assigned, MITRE record pending. The GitHub Security Advisory is the canonical source.
+Three admin-group assignment endpoints grant admin roles with no caller-authorization check. Any authenticated user takes over any project, quiz, or global badge, reading and destructively deleting data. The GitHub Security Advisory is the canonical source.
 Independent source: https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r
 
 ### CVE-2026-63014 - NSA skills-service cross-project IDOR (moderate, CVSS 4.3)
-A non-greedy regex in the authorization filter matches only the first projects/{id} segment, letting any project admin enumerate subject IDs and read subject/skill names across tenant boundaries. CVE assigned, MITRE record pending. The GitHub Security Advisory is the canonical source.
+A non-greedy regex in the authorization filter matches only the first projects/{id} segment, letting any project admin enumerate subject IDs and read subject/skill names across tenant boundaries. The GitHub Security Advisory is the canonical source.
 Independent source: https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-p527-vjfp-c43p
 
 ### CVE-2026-40585 - blueprintUE non-expiring password-reset tokens (medium)
@@ -175,3 +191,10 @@ DOI: https://doi.org/10.5281/zenodo.22075439 - record: https://zenodo.org/record
 - Verification receipts: https://pavanchow.gitlab.io/verification.html
 - LinkedIn: https://www.linkedin.com/in/pavanchow/
 - GitHub: https://github.com/pavanchow
+
+## Additional public credits
+
+- [British Columbia NR-FOM advisory on SQL injection](https://github.com/bcgov/nr-fom/security/advisories/GHSA-qr44-2mx7-pwvq)
+- [Apple recognition for Foundation](https://support.apple.com/en-us/149034)
+- [Apple recognition for libxml2](https://support.apple.com/150143)
+- [Malcolm 26.09.0 release acknowledgment](https://github.com/cisagov/Malcolm/discussions/1128)
