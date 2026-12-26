@@ -16,7 +16,7 @@
 <meta name="citation_doi" content="10.5281/zenodo.22075439">
 <meta name="citation_publisher" content="Zenodo">
 <meta name="citation_keywords" content="path traversal; zip slip; decompression bomb; inode exhaustion; allowlist; confused deputy; yt-dlp; CVE-2026-63134; CVE-2026-63133; CVE-2026-50023">
-<meta name="description" content="File-write attacks from attacker-controlled archive and download metadata across three 2026 CVEs, unified by a guard/sink mismatch: a security predicate applied to one representation and omitted at a semantically equivalent sink.">
+<meta name="description" content="Read the preprint on how archive and download names become file paths, with public case studies, a PDF and a citation guide.">
 <meta name="author" content="Pavan Nallamothu">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Trusting the Filename: File-Write Attacks from Untrusted Archive and Download Metadata">
@@ -60,6 +60,7 @@
   }
 }
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pavan Nallamothu", "item": "https://pavanchow.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Trusting the Filename", "item": "https://pavanchow.github.io/papers/trusting-the-filename.html"}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -68,6 +69,7 @@
   <p class="authors"><a href="/about/" rel="author">Pavan Nallamothu</a></p>
   <p class="meta">Preprint &middot; Zenodo &middot; August 24, 2026 &middot; <a href="https://doi.org/10.5281/zenodo.22075439">doi:10.5281/zenodo.22075439</a> &middot; <a href="https://doi.org/10.20944/preprints202608.2314.v2">Preprints.org doi:10.20944/preprints202608.2314.v2</a></p>
   <p><a class="btn" href="trusting-the-filename.pdf">Download PDF</a></p>
+  <h2>Reading the paper</h2><p class="abs">Follow a filename from the metadata a program reads to the location where it saves the file. The case studies include <a href="/cve/CVE-2026-50023.html">yt-dlp</a> and <a href="/cve/CVE-2026-63134.html">Malcolm</a>. The <a href="https://pavanchow.netlify.app/file-boundaries/">reading guide</a> includes discussion questions and a BibTeX citation.</p>
   <h2>Abstract</h2>
   <p class="abs">Applications treat names, paths, and extensions carried inside archive manifests and download metadata as if the application had chosen them. It did not. A tar entry pathname, an HLS subtitle URI, a shortcut extension, each is attacker-controlled, and each is later used verbatim as a filesystem decision. We study three 2026 CVEs that share this structure. CVE-2026-63134 (CISA Malcolm, CVSS 5.4) is a directory traversal in which directory entries skip the path guard that file entries pass, and os.path.join(dest, "/tmp/x") evaluates to /tmp/x because Python discards every argument before an absolute component, so the destination silently vanishes. CVE-2026-63133 (CVSS 6.5) is an inode-exhaustion denial of service in the same extractor: a ~50 KB archive of 50,000 empty directory entries creates 50,000 inodes in 2.2 s at an amplification of 1.0 inode per compressed byte, and a depth-axis variant produces many inodes from one entry. CVE-2026-50023 (yt-dlp, CVSS 8.3) is executable-shortcut injection: a permission scoped to the --write-link feature was hoisted to a global extension allowlist, so a subtitle track whose URI ends in .desktop writes an executable shortcut under --write-subs. The unifying class is trusting attacker-controlled filesystem metadata, and the cross-cutting root cause is a guard/sink mismatch: the security predicate is applied to one representation or context and omitted at a semantically equivalent sink. We give the exact code, payloads, and measured numbers, and ship three static audit rules.</p>
   <p class="idx"><strong>Index terms:</strong> path traversal, zip slip, decompression bomb, inode exhaustion, allowlist, confused deputy, yt-dlp.</p>

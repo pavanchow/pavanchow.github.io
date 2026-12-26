@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
-<link rel="canonical" href="https://pavanchow.github.io/blog/docker/docker.html" />
-<title>Docker</title>
+<link rel="canonical" href="https://pavanchow.gitlab.io/blog/docker/docker.html">
+<title>Docker images, containers and writable layers | Developer notes</title>
+<meta name="description" content="Compare two containers created from one Docker image and see which file changes survive a restart.">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
@@ -41,33 +42,13 @@ body, html {
 <!-- About Container -->
 <div class="w3-container" id="about">
   <div class="w3-content" style="max-width:700px">
-    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide">Docker</span></h5>
-    <p>First you run the following code to get updated system:</p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>sudo apt-get update </i></p>
-    </div>
-    <p>Install Logwatch with the following command</p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>sudo apt-get install logwatch</i></p>
-    </div>
-    <p>We have to create a directory that Logwatch dosent do by default.</p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>sudo mkdir /var/cache/logwatch</i></p>
-    </div>
-    <p>Now, We should copy logwatch.conf to <strong>/etc/logwatch/conf/</strong> and that is the file we will configurate.</p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>sudo cp /usr/share/logwatch/default.conf/logwatch.conf /etc/logwatch/conf/</i></p>
-    </div>
-    <p> After that open up the logwatch.conf file using following path</p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>sudo vim /etc/logwatch/conf/logwatch.conf</i></p>
-    </div>
-    <p>Make the following changes, save it and exit the file. </p>
-    <div class="w3-panel w3-leftbar w3-light-grey">
-      <p><i>MailTo = alerts@vlabs.ac.in<br> Range = today<br> Detail = high</i></p>
-    </div>
-    <p>Type logwatch in your terminal to check if logwtach is running in the background.</p>
-    <p>You are good to go.</p>
+    <h1 style="font-size:18px" class="w3-center w3-padding-64"><span class="w3-tag w3-wide">Docker</span></h1>
+    <p>Compare two containers created from one Docker image and see which file changes survive a restart.</p>
+    <div class="w3-panel w3-leftbar w3-light-grey"><pre style="white-space:pre-wrap;overflow-wrap:anywhere">Image: report template
+Container A: template + report.txt
+Container B: template</pre></div>
+    <p>Restarting A keeps its writable layer. Removing A discards that layer. If the report must survive replacement, write it to a volume and mount that volume in the next container.</p>
+    <p><a href="https://pavanchow.gitlab.io/blog/docker/docker.html">Full walkthrough</a> · <a href="/blog/">Developer notes</a></p>
   </div>
 </div>
 <!-- Contact/Area Container -->
