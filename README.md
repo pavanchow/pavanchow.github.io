@@ -2,10 +2,9 @@
 
 **Security Researcher** - Jersey City, NJ · MS Cybersecurity, Pace University
 
-Published vulnerability research credited by Apple, CISA, the NSA, NASA, and open-source
-maintainers. 26 assigned CVEs across Apple, CISA, the NSA, AutoGPT, PowSyBl, yt-dlp, and
-BlueprintUE, plus published GitHub Security Advisories and two research papers on
-SSRF and archive/download file-write attacks.
+My research has led to **26 assigned CVEs**, with **24 public disclosures** across ten projects and vendors. Apple, CISA, the NSA, NASA and open-source maintainers have credited my work.
+
+[CVE index](https://pavanchow.github.io/cve/) · [Interactive timeline](https://pavanchow.web.app/) · [2026 research report](https://pavanchow.github.io/research/2026/)
 
 Website: https://pavanchow.github.io/
 

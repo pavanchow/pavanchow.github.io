@@ -463,7 +463,7 @@ footer a{color:var(--text-muted)}footer a:hover{color:var(--accent)}
       <div class="hero-text">
         <div class="hero-tag">// root@pavan ~ ./build</div>
         <h1>Pavan Nallamothu<br><span class="typewriter-line" id="typewriter"></span><span class="caret"></span></h1>
-        <p class="lead">I build offensive security tooling and break systems. Sixty-two open-source builds, several of them security tools, a live exploit lab, and 26 assigned CVEs across Apple, CISA, the NSA, AutoGPT, PowSyBl, yt-dlp, and BlueprintUE. This is where the code and the exploits live.</p>
+        <p class="lead">I’m a security researcher and penetration tester in Jersey City. I build open-source tools and report vulnerabilities to maintainers. My research has led to 26 assigned CVEs, with 24 public disclosures across ten projects and vendors.</p>
         <div class="hero-meta">
           <span>📍 <strong>Jersey City, NJ</strong></span>
           <span>🎓 <strong>M.S. Cybersecurity · Pace University</strong></span>
@@ -492,7 +492,8 @@ footer a{color:var(--text-muted)}footer a:hover{color:var(--accent)}
     <div class="section-head">
       <div>
         <h2 class="section-title">CVE Research</h2>
-        <p class="section-sub">My research has led to 26 assigned CVEs. These 24 public write-ups cover issues from browser navigation to file handling. Two assignments await disclosure.</p>
+        <p class="section-sub">Explore 24 public disclosures in the <a href="/cve/" style="color:var(--accent)">CVE index</a> or filter the <a href="https://pavanchow.web.app/" style="color:var(--accent)">interactive timeline</a> by project and month.</p>
+        <p class="section-sub" style="margin-top:10px">Recent disclosures include <a href="/cve/CVE-2026-160085.html" style="color:var(--accent)">Portainer (shared credit)</a>, <a href="/cve/CVE-2026-156845.html" style="color:var(--accent)">Zeek</a> and <a href="/cve/CVE-2026-126277.html" style="color:var(--accent)">NocoDB</a>. Read the <a href="/research/2026/" style="color:var(--accent)">2026 research report</a> for the full breakdown.</p>
         <p class="section-sub" style="margin-top:10px"><a href="/cve/CVE-2026-140105.html" style="color:var(--accent)">PowSyBl Core (CVE-2026-140105)</a>, <a style="color:var(--accent)" href="/cve/CVE-2026-140311.html">CISA Malcolm (CVE-2026-140311)</a>, <a style="color:var(--accent)" href="/cve/CVE-2026-132339.html">Apple Model I/O (CVE-2026-132339)</a>, <a style="color:var(--accent)" href="/cve/CVE-2026-133457.html">AutoGPT (CVE-2026-133457)</a>.</p>
         <p class="section-sub" style="margin-top:10px">Credited by CISA in advisory <a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-230-01" target="_blank" rel="noopener" style="color:var(--accent)">ICSA-26-230-01</a> for reporting CVE-2026-63133, CVE-2026-63134, and CVE-2026-63177 in CISA Malcolm, and by Apple in <a href="https://support.apple.com/en-us/128072" target="_blank" rel="noopener" style="color:var(--accent)">macOS security updates</a>.</p>
       </div>
@@ -1394,9 +1395,9 @@ function esc(s) {
 /* ====== 26 assigned CVEs ====== */
 var MY_CVES = [
   {id:'CVE-2026-140105',sev:'medium',tag:'PowSyBl Core',title:'Time series JSON parsing',desc:'Recursive JSON parsing in the PowSyBl time series API could exhaust the Java stack and interrupt processing.',url:'/cve/CVE-2026-140105.html',meta:'6.5 · Advisory published Dec 3, 2026'},
-  {"id": "CVE-2026-156845", "sev": "medium", "tag": "Zeek", "title": "HTTP analysis inconsistency", "url": "https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648", "meta": "Medium \u00b7 2026-12-21"},
-  {"id": "CVE-2026-126277", "sev": "high", "tag": "NocoDB", "title": "Resource use in public shared views", "url": "https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j", "meta": "High \u00b7 2026-11-13"},
-  {"id": "CVE-2026-160085", "sev": "high", "tag": "Portainer", "title": "Authorization checks during container recreation", "url": "https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9", "meta": "High \u00b7 2026-12-26"},
+  {"id": "CVE-2026-156845", "sev": "medium", "tag": "Zeek", "title": "HTTP analysis inconsistency", "url": "/cve/CVE-2026-156845.html", "meta": "Medium \u00b7 2026-12-21", "desc": "The Zeek advisory credits Pavan Nallamothu for reporting an inconsistency in HTTP message analysis."},
+  {"id": "CVE-2026-126277", "sev": "high", "tag": "NocoDB", "title": "Resource use in public shared views", "url": "/cve/CVE-2026-126277.html", "meta": "High \u00b7 2026-11-13", "desc": "NocoDB credits Pavan Nallamothu for reporting excessive resource use in public shared views."},
+  {"id": "CVE-2026-160085", "sev": "high", "tag": "Portainer", "title": "Authorization checks during container recreation", "url": "/cve/CVE-2026-160085.html", "meta": "High \u00b7 2026-12-26", "desc": "The CVE record lists pavanchow among 11 finders. Portainer also credits the report in its project advisory."},
   {id:'CVE-2026-140311',sev:'critical',tag:'CISA Malcolm',title:'Stored cross-site scripting in uploaded files',
    desc:'Malcolm served uploaded HTML from its own origin. Opening a shared file could run scripts with the permissions of the signed-in viewer.',
    url:'https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j',meta:'9.2 (CVSS v4.0) · 2026-12-15'},
