@@ -90,6 +90,8 @@ https://pavanchow.github.io/diy/
 https://pavanchow.github.io/game/
 https://pavanchow.github.io/web/
 https://pavanchow.github.io/how-to.html
+https://pavanchow.github.io/cve/CVE-2026-CVE-2026-156845.html
+https://pavanchow.github.io/cve/CVE-2026-CVE-2026-126277.html
 https://pavanchow.github.io/cve/CVE-2026-140311.html
 https://pavanchow.github.io/cve/CVE-2026-132339.html
 https://pavanchow.github.io/cve/CVE-2026-133457.html
