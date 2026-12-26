@@ -1,8 +1,8 @@
 # Pavan Nallamothu - Offensive Security Research (full)
 
-> Offensive security researcher. 25 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
+> Offensive security researcher. 26 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
 
-Of 25 assigned CVEs, 23 have public advisories and two remain private.
+Of 26 assigned CVEs, 24 have public advisories and two remain private.
 
 - [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
@@ -15,6 +15,10 @@ https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648
 ### CVE-2026-126277 - NocoDB · Resource use in public shared views
 NocoDB could consume excessive resources while processing a public shared view. The project credits Pavan Nallamothu for reporting the issue.
 https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j
+
+### CVE-2026-160085 - Portainer · Authorization checks during container recreation
+Portainer credits Pavan Nallamothu (pavanchow) as one of the reporters. The published CVE lists 11 finders.
+https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9
 
 ### CVE-2026-140311 - CISA Malcolm · Stored cross-site scripting in uploaded files
 Malcolm served uploaded HTML from its own origin. Opening a shared file could run scripts with the permissions of the signed-in viewer. The published record covers Malcolm through 26.09.0. CISA rates the issue 8.7 High under CVSS v3.1 and 9.2 Critical under v4.0.

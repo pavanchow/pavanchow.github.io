@@ -3,7 +3,7 @@
 **Security Researcher** - Jersey City, NJ · MS Cybersecurity, Pace University
 
 Published vulnerability research credited by Apple, CISA, the NSA, NASA, and open-source
-maintainers. 25 assigned CVEs across Apple, CISA, the NSA, AutoGPT, PowSyBl, yt-dlp, and
+maintainers. 26 assigned CVEs across Apple, CISA, the NSA, AutoGPT, PowSyBl, yt-dlp, and
 BlueprintUE, plus published GitHub Security Advisories and two research papers on
 SSRF and archive/download file-write attacks.
 
@@ -21,6 +21,7 @@ Website: https://pavanchow.github.io/
 | [CVE-2026-140105](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) | PowSyBl Core | Denial of service |
 | [CVE-2026-156845](https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648) | Zeek | HTTP analysis inconsistency |
 | [CVE-2026-126277](https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j) | NocoDB | Resource use in public shared views |
+| [CVE-2026-160085](https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9) | Portainer | Authorization checks during container recreation |
 | [CVE-2026-140311](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j) | CISA Malcolm | Stored cross-site scripting in uploaded files |
 | [CVE-2026-132339](https://support.apple.com/150143) | Apple Model I/O | Integer overflow and denial of service |
 | [CVE-2026-133457](https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-q5jq-5368-v5cf) | AutoGPT | Browser navigation SSRF |

@@ -1,10 +1,10 @@
 # Pavan Nallamothu - Offensive Security Tooling and Exploits
 
-> Offensive security researcher. 25 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). Every claim below links to an independent, third-party source that credits "pavanchow" / "Pavan Nallamothu".
+> Offensive security researcher. 26 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). Every claim below links to an independent, third-party source that credits "pavanchow" / "Pavan Nallamothu".
 
 This site (pavanchow.github.io) is the technical hub: per-CVE detail, reproduction scripts, the two papers, 60 from-scratch systems tools, and two standalone projects. The researcher/credentials hub is pavanchow.gitlab.io. Each CVE line points to the vendor or GitHub Security Advisory that names the reporter, not to a self-authored page.
 
-Of 25 assigned CVEs, 23 have public advisories and two remain private.
+Of 26 assigned CVEs, 24 have public advisories and two remain private.
 
 - [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
@@ -14,6 +14,7 @@ Of 25 assigned CVEs, 23 have public advisories and two remain private.
 ## CVEs (independent advisory = credit proof)
 - [CVE-2026-156845 - Zeek · HTTP analysis inconsistency](https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648)
 - [CVE-2026-126277 - NocoDB · Resource use in public shared views](https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j)
+- [CVE-2026-160085 - Portainer · Authorization checks during container recreation](https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9)
 - [CVE-2026-140311 - CISA Malcolm · Stored cross-site scripting in uploaded files](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j)
 - [CVE-2026-132339 - Apple Model I/O · Integer overflow and denial of service](https://support.apple.com/150143)
 - [CVE-2026-133457 - AutoGPT · Browser navigation SSRF](https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-q5jq-5368-v5cf)
