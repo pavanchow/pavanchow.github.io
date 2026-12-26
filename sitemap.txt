@@ -96,3 +96,9 @@ https://pavanchow.github.io/cve/CVE-2026-140311.html
 https://pavanchow.github.io/cve/CVE-2026-132339.html
 https://pavanchow.github.io/cve/CVE-2026-133457.html
 https://pavanchow.github.io/cve/CVE-2026-140105.html
+https://pavanchow.github.io/research/2026/
+https://pavanchow.github.io/research/2026/apple/
+https://pavanchow.github.io/research/2026/malcolm/
+https://pavanchow.github.io/research/2026/autogpt/
+https://pavanchow.github.io/research/2026/zeek/
+https://pavanchow.github.io/research/2026/counting/
