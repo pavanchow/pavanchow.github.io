@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata - Pavan Nallamothu</title>
+<link rel="canonical" href="https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html">
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg">
+<link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
+<meta name="citation_title" content="Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata">
+<meta name="citation_author" content="Nallamothu, Pavan">
+<meta name="citation_publication_date" content="2026/09/03">
+<meta name="citation_online_date" content="2026/09/03">
+<meta name="citation_pdf_url" content="https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.pdf">
+<meta name="citation_abstract_html_url" content="https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html">
+<meta name="citation_doi" content="10.5281/zenodo.22288349">
+<meta name="citation_publisher" content="Zenodo">
+<meta name="citation_keywords" content="path traversal, zip slip, static analysis, taint analysis, archive extraction, resource exhaustion, confused deputy, software supply chain">
+<meta name="description" content="Pavan Nallamothu compares static analysis methods across 11 disclosed cases involving archive extraction and downloads. Read the September 2026 preprint.">
+<meta name="author" content="Pavan Nallamothu">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata">
+<meta property="og:description" content="Pavan Nallamothu compares static analysis methods across 11 disclosed cases involving archive extraction and downloads. Read the September 2026 preprint.">
+<meta property="og:url" content="https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html">
+<style>
+  :root{--bg:#f7f8fa;--card:#fff;--text:#1f2328;--muted:#59636e;--accent:#0969da;--border:#e1e4e8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+  a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+  .back{font-size:.9rem;color:var(--muted)}
+  h1{font-size:1.7rem;line-height:1.25;margin:18px 0 10px;letter-spacing:-.01em}
+  .authors{font-size:1.05rem;margin-bottom:4px}
+  .meta{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;font-weight:600;font-size:.95rem}
+  .btn:hover{text-decoration:none;opacity:.92}
+  h2{font-size:1.05rem;margin:30px 0 10px}
+  p.abs{color:#2b3138}
+  .idx{color:var(--muted);font-size:.9rem;margin-top:16px}
+  footer{margin-top:40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border);padding-top:18px}
+</style>
+<meta property="og:image" content="https://pavanchow.github.io/img/pavan-nallamothu.jpg" />
+<meta name="twitter:image" content="https://pavanchow.github.io/img/pavan-nallamothu.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html",
+  "url": "https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html",
+  "headline": "Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata",
+  "name": "Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata",
+  "author": {
+    "@type": "Person",
+    "@id": "https://pavanchow.gitlab.io/#pavan",
+    "name": "Pavan Nallamothu",
+    "url": "https://pavanchow.github.io/about/",
+    "sameAs": "https://orcid.org/0009-0009-1481-6629"
+  },
+  "datePublished": "2026-09-03",
+  "inLanguage": "en",
+  "identifier": "10.5281/zenodo.22288349",
+  "sameAs": "https://doi.org/10.5281/zenodo.22288349",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.pdf"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Pavan Nallamothu",
+      "item": "https://pavanchow.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Trusting the Filename · September study",
+      "item": "https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <p class="back"><a href="/#publications">&larr; Publications</a></p>
+  <h1>Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata</h1>
+  <p class="authors"><a href="/about/" rel="author">Pavan Nallamothu</a></p>
+  <p class="meta">Preprint &middot; Zenodo &middot; September 3, 2026 &middot; <a href="https://doi.org/10.5281/zenodo.22288349">10.5281/zenodo.22288349</a></p>
+  <p><a class="btn" href="trusting-the-filename-systematic-study.pdf">Download the September study (PDF)</a></p>
+  <h2>Abstract</h2>
+  <p class="abs">Applications routinely treat the names, paths, and extensions inside archive manifests and download metadata as values they chose themselves. They did not. A tar entry pathname, a download&#x27;s Content-Disposition filename, a subtitle URI&#x27;s extension: every one is an attacker-controlled string, and every one is later consumed verbatim as a filesystem decision. I systematize this class over eleven real CVEs across eight open-source projects and the CPython standard library, in Python and JavaScript, and sort them into three failure modes: (A) an inconsistently applied guard, omitted at a semantically equivalent sink; (B) a missing resource invariant, no budget on count, size, depth, or iteration; and (C) an absent guard, the canonical Zip-Slip shape. Standard taint static analysis has a systematic blind spot on this class: its dedicated queries model the archive or download library as a trusted taint source and flag only downstream consumers, so they under-detect the bug precisely when it lives inside the library itself. On my corpus, CodeQL&#x27;s default tarslip/zipslip queries catch 0 of 11 and Semgrep&#x27;s public registry catches 1 of 11. My remedy is a three-technique detection pack: taint re-sourced to the metadata field where the library parses it, plus structural guard-absence and budget-absence rules for the cases taint cannot discriminate. As a five-rule Semgrep pack the detector catches 8 of 11 CVEs at the real vulnerable sink with clean regression discrimination, at controlled-corpus precision 0.27, or 7 of 11 at 0.50 once one deliberately noisy rule is dropped, against 0.03 for the registry baseline on the same 45-package set. Three residual misses remain and both baselines share them, so the re-sourced detector is never worse. A replication artifact (the Semgrep rule pack, the labeled 11-CVE corpus with commit SHAs, the negative-corpus list, the predetermined catch criterion, the ext4 inode-exhaustion reproduction, and the raw detector logs) accompanies the paper.</p>
+  <p class="idx"><strong>Index terms</strong> &middot; path traversal, zip slip, static analysis, taint analysis, archive extraction, resource exhaustion, confused deputy, software supply chain</p>
+  <h2>How to cite</h2>
+  <p>Nallamothu, P. (2026, September 3). <cite>Trusting the Filename: A Systematization and Detection Study of File-Write Attacks from Untrusted Archive and Download Metadata</cite> [Preprint]. Zenodo. <a href="https://doi.org/10.5281/zenodo.22288349">https://doi.org/10.5281/zenodo.22288349</a></p>
+  <footer>Unmodified PDF by Pavan Nallamothu, from <a href="https://zenodo.org/records/22288349">Zenodo</a> under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://orcid.org/0009-0009-1481-6629">ORCID</a> &middot; <a href="trusting-the-filename.html">Separate August paper</a></footer>
+</div>
+</body>
+</html>

@@ -2,6 +2,7 @@ https://pavanchow.github.io/
 https://pavanchow.github.io/about/
 https://pavanchow.github.io/papers/ssrf-beyond-http.html
 https://pavanchow.github.io/papers/trusting-the-filename.html
+https://pavanchow.github.io/papers/trusting-the-filename-systematic-study.html
 https://pavanchow.github.io/epi-ssrf/
 https://pavanchow.github.io/cve/
 https://pavanchow.github.io/cve/CVE-2026-43763.html
