@@ -250,7 +250,7 @@ a:hover{text-decoration:underline}
   background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 0 12px var(--accent);transition:width 80ms linear}
 
 header.nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);overflow:visible}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;overflow:visible}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(12px,2vw,20px);overflow:visible;position:relative}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.15rem;cursor:pointer;background:none;border:none;color:var(--text);font-family:'JetBrains Mono',monospace;padding:0 10px 0 12px;min-width:0;overflow:visible}
 .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 10px var(--accent-2);animation:pulse 2s infinite;flex-shrink:0;margin-left:2px}
 .brand-name{position:relative;display:inline-block;white-space:nowrap}
@@ -265,18 +265,28 @@ header.nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--
 @keyframes pulse{50%{opacity:.4}}
 @keyframes blink{50%{opacity:0}}
 .nav-right{display:flex;align-items:center;gap:10px}
-.nav-links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.nav-links{display:flex;gap:clamp(12px,1.45vw,18px);align-items:center;white-space:nowrap}
+.nav-links a{display:flex;align-items:center;min-height:44px}
+.nav-right,.brand{flex:none}
+.nav-right{gap:8px}
+.nav-links{margin-right:8px}
 .nav-links a{color:var(--text-muted);font-size:.9rem;font-weight:500}
 .nav-links a:hover{color:var(--text);text-decoration:none}
 .theme-toggle{display:flex;align-items:center;gap:8px;background:var(--bg-card);border:1px solid var(--border);color:var(--text);height:44px;padding:0 14px;border-radius:12px;cursor:pointer;font-size:.85rem;font-family:'JetBrains Mono',monospace;font-weight:600;flex-shrink:0}
 .theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
 .theme-toggle .ico{font-size:1rem}
-.hamburger{display:none;background:var(--bg-card);border:1px solid var(--border);color:var(--text);width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.2rem;align-items:center;justify-content:center;flex-shrink:0}
-.nav-panel{display:none;flex-direction:column;gap:6px;padding:10px 20px 16px;border-bottom:1px solid var(--border);background:var(--bg-elev)}
-.nav-panel.open{display:flex}
-.nav-panel a{padding:12px 6px;color:var(--text);font-weight:500;border-bottom:1px solid var(--border)}
-.nav-panel a:last-child{border-bottom:none}
-@media(max-width:900px){.nav-links{display:none}.hamburger{display:flex}.theme-toggle .label{display:none}.theme-toggle{padding:0 10px}}
+.hamburger{display:flex;background:var(--bg-card);border:1px solid var(--border);color:var(--text);width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.2rem;align-items:center;justify-content:center;flex-shrink:0}
+.hamburger{width:auto;gap:6px;padding:0 12px;color:var(--text);font-family:inherit;font-size:.9rem;font-weight:600}
+.hamburger:hover,.hamburger[aria-expanded=true]{color:var(--accent);border-color:var(--accent)}
+.menu-icon{display:none}
+.nav-panel{display:none;position:absolute;top:100%;right:max(12px,calc((100% - 1060px)/2));width:min(460px,calc(100% - 24px));max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain;padding:8px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;box-shadow:0 14px 36px #0002}
+.nav-panel.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.nav-panel a{display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 12px;color:var(--text);font-size:.93rem;font-weight:500;border-radius:9px}
+.nav-panel a:hover,.nav-panel a:focus-visible{background:var(--bg-elev);color:var(--accent);text-decoration:none}
+@media(min-width:64rem){.nav-panel.open a.primary-link{display:none}}
+@media(max-width:69rem){.theme-toggle .label{display:none}.theme-toggle{width:44px;justify-content:center;padding:0}}
+@media(width < 64rem){.nav-links,.menu-label{display:none}.menu-icon{display:block;font-size:1.2rem}.hamburger{width:44px;padding:0}}
+@media(max-width:30rem){.nav-panel.open{grid-template-columns:1fr}.nav-inner .brand{padding:0;gap:7px}}
 
 .hero{padding:clamp(60px,12vw,120px) 0 clamp(50px,8vw,80px);position:relative;overflow:hidden}
 #matrix-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.15;pointer-events:none}
@@ -452,29 +462,26 @@ footer a{color:var(--text-muted)}footer a:hover{color:var(--accent)}
         <a href="#contributions">Contributions</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-        <a href="https://github.com/pavanchow" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/pavanchow/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://orcid.org/0009-0009-1481-6629" target="_blank" rel="noopener" title="ORCID iD: 0009-0009-1481-6629" style="display:inline-flex;align-items:center;gap:5px">
-          <svg width="15" height="15" viewBox="0 0 256 256" aria-hidden="true" style="flex-shrink:0"><path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/><path fill="#FFF" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1 5.6 0 10.1 4.6 10.1 10.1z"/></svg>ORCID ↗</a>
-        <a href="https://scholar.google.com/citations?user=QMee5GMAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
       </nav>
       <button class="theme-toggle" id="themeToggle" aria-label="Cycle theme">
         <span class="ico" id="themeIco">☀</span><span class="label" id="themeLabel">light</span>
       </button>
-      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navPanel"><span class="menu-label">More ▾</span><span class="menu-icon" aria-hidden="true">☰</span></button>
     </div>
   </div>
-  <div class="nav-panel" id="navPanel">
-    <a href="#cve-portfolio">CVE Portfolio</a>
+  <nav class="nav-panel" id="navPanel" aria-label="Additional links">
+<a class="primary-link" href="/about/" rel="author">About</a>
+    <a href="/contributions/">Open Source Contributions</a>
+    <a class="primary-link" href="#cve-portfolio">CVE Portfolio</a>
     <a href="#lab">From the Lab</a>
-    <a href="#publications">Publications</a>
-    <a href="#recognition">Recognition</a>
-    <a href="#contributions">Contributions</a>
-    <a href="#experience">Experience</a>
+    <a class="primary-link" href="#publications">Publications</a>
+    <a class="primary-link" href="#recognition">Recognition</a>
+    <a class="primary-link" href="#contributions">Contributions</a>
+    <a class="primary-link" href="#experience">Experience</a>
     <a href="#education">Education &amp; Certs</a>
     <a href="#community">Community</a>
     <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <a class="primary-link" href="#contact">Contact</a>
     <a href="https://github.com/pavanchow" target="_blank" rel="noopener">GitHub ↗</a>
     <a href="https://www.linkedin.com/in/pavanchow/" target="_blank" rel="noopener">LinkedIn ↗</a>
     <a href="https://orcid.org/0009-0009-1481-6629" target="_blank" rel="noopener" title="ORCID iD: 0009-0009-1481-6629" style="display:inline-flex;align-items:center;gap:6px">
@@ -483,7 +490,7 @@ footer a{color:var(--text-muted)}footer a:hover{color:var(--accent)}
     <a rel="me" href="https://openalex.org/A5147995695">OpenAlex</a>
     <a href="https://doi.org/10.6084/m9.figshare.35496760">CVE dataset ↗</a>
     <a href="https://scholar.google.com/citations?user=QMee5GMAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
-  </div>
+  </nav>
 </header>
 
 <main>
@@ -1349,18 +1356,26 @@ function cycleTheme() {
 })();
 
 /* ====== MOBILE MENU ====== */
-document.getElementById('hamburger').addEventListener('click', function() {
-  var panel = document.getElementById('navPanel');
-  var isOpen = panel.classList.toggle('open');
-  this.setAttribute('aria-expanded', isOpen);
-  this.textContent = isOpen ? '✕' : '☰';
-});
-document.querySelectorAll('#navPanel a').forEach(function(a) {
-  a.addEventListener('click', function() {
-    document.getElementById('navPanel').classList.remove('open');
-    document.getElementById('hamburger').textContent = '☰';
+(function(){
+  const button = document.getElementById('hamburger');
+  const panel = document.getElementById('navPanel');
+  const header = button.closest('header');
+  function setOpen(open) {
+    panel.classList.toggle('open',open);
+    button.setAttribute('aria-expanded',String(open));
+    button.querySelector('.menu-icon').textContent = open ? '✕' : '☰';
+  }
+  button.addEventListener('click',()=>setOpen(!panel.classList.contains('open')));
+  panel.addEventListener('click',e=>{if(e.target.closest('a')) setOpen(false)});
+  document.addEventListener('click',e=>{if(!button.contains(e.target) && !panel.contains(e.target)) setOpen(false)});
+  document.addEventListener('focusin',e=>{if(!header.contains(e.target)) setOpen(false)});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && panel.classList.contains('open')) {
+      setOpen(false);
+      button.focus();
+    }
   });
-});
+})();
 
 /* ====== BRAND SCRAMBLE ====== */
 var chars = '!<>-_\\/[]{}-=+*^?#________01ABCDEF';
