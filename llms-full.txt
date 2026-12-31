@@ -1,8 +1,8 @@
 # Pavan Nallamothu - Offensive Security Research (full)
 
-> Offensive security researcher. 27 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
+> Offensive security researcher. 28 assigned CVEs across Apple, CISA, NSA, AutoGPT, PowSyBl, yt-dlp and BlueprintUE, plus two open-access papers (Zenodo). This file expands the manifest in /llms.txt with the full technical body of each item. Every item carries the independent third-party advisory that credits "pavanchow" / "Pavan Nallamothu". The researcher/credentials hub is https://pavanchow.gitlab.io/.
 
-Of 27 assigned CVEs, 25 have public advisories and two remain private.
+Of 28 assigned CVEs, 26 have public advisories and two remain private.
 
 - [CVE-2026-140105 - PowSyBl Core](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) · Public advisory, CVE registry status reserved.
 
@@ -15,6 +15,10 @@ https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648
 ### CVE-2026-126277 - NocoDB · Resource use in public shared views
 NocoDB could consume excessive resources while processing a public shared view. The project credits Pavan Nallamothu for reporting the issue.
 https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j
+
+### CVE-2026-162630 - Fast DDS · Heap buffer overflow in StatelessReader fragment handling
+eProsima credits Pavan Nallamothu (pavanchow) as one of four finders. The advisory rates the incomplete fix for CVE-2025-62799 High (CVSS 3.1, 8.2).
+https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-33xc-m88x-3cp8
 
 ### CVE-2026-161962 - Fast DDS · Buffer overflow in CryptoToken deserialization
 eProsima credits Pavan Nallamothu (pavanchow) and st4nw as joint finders. The Fast DDS advisory rates this issue High (CVSS 3.1, 7.2).

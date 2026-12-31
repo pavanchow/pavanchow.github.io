@@ -2,7 +2,7 @@
 
 **Security Researcher** - Jersey City, NJ · MS Cybersecurity, Pace University
 
-My research has led to **27 assigned CVEs**, with **25 public disclosures** across eleven projects and vendors. Apple, CISA, the NSA, NASA and open-source maintainers have credited my work.
+My research has led to **28 assigned CVEs**, with **26 public disclosures** across eleven projects and vendors. Apple, CISA, the NSA, NASA and open-source maintainers have credited my work.
 
 [CVE index](https://pavanchow.github.io/cve/) · [Interactive timeline](https://pavanchow.web.app/) · [2026 research report](https://pavanchow.github.io/research/2026/)
 
@@ -21,6 +21,7 @@ Website: https://pavanchow.github.io/
 | [CVE-2026-140105](https://github.com/powsybl/powsybl-core/security/advisories/GHSA-h7ww-p44v-x65r) | PowSyBl Core | Denial of service |
 | [CVE-2026-156845](https://github.com/zeek/zeek/security/advisories/GHSA-rr24-3xvr-v648) | Zeek | HTTP analysis inconsistency |
 | [CVE-2026-126277](https://github.com/nocodb/nocodb/security/advisories/GHSA-2j2m-jqcx-2q2j) | NocoDB | Resource use in public shared views |
+| [CVE-2026-162630](https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-33xc-m88x-3cp8) | Fast DDS | Heap buffer overflow in StatelessReader fragment handling |
 | [CVE-2026-161962](https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-j4xc-fjx8-wfg4) | Fast DDS | Buffer overflow in CryptoToken deserialization |
 | [CVE-2026-160085](https://github.com/portainer/portainer/security/advisories/GHSA-jx29-p68r-pvh9) | Portainer | Authorization checks during container recreation |
 | [CVE-2026-140311](https://github.com/cisagov/Malcolm/security/advisories/GHSA-qv8w-m37v-6c7j) | CISA Malcolm | Stored cross-site scripting in uploaded files |
